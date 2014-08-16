@@ -12,7 +12,7 @@ update-repo:
 
 dependency-install:
 	/usr/local/bin/composer install
-        bower install
+        /usr/local/bin/bower install
 
 generate-proxies:
         vendor/bin/doctrine orm:generate:proxies
