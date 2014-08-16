@@ -1,6 +1,8 @@
 # Makefile
 
-`.PHONY: all update-repo dependency-install unit-tests file-permission
+name: `makefile`
+```
+.PHONY: all update-repo dependency-install unit-tests file-permission
 
 all: update-repo dependency-install unit-tests file-permission
 
@@ -21,6 +23,13 @@ unit-tests:
 file-permission:
 	chmod 777 application/logs
 	chmod 777 application/cache
-	chmod 777 application/models/proxies`
+	chmod 777 application/models/proxies
+```
 
-# Deployment Script
+# Deployment Script:
+
+name: `deploy.php`
+```
+<?php
+echo shell_exec("make >application/logs/deploy.log 2>&1 </dev/null &");
+```
