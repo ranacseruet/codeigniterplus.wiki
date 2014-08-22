@@ -31,6 +31,9 @@ file-permission:
 	chmod 777 application/models/proxies
 ```
 
+if you don't have any knowledge about makefile, you can consider reading this article on [building php application using makefile](http://codesamplez.com/management/build-php-web-application-makefile)
+
+
 # Remote Deployment Script:
 
 If you have your project hosted on a remote repository(github/bitbucket), then you can easily implement automated deployment process on push hook event. Put the following file on your project root with web server user has execution access to it and point to it from hook settings. See the magic!
