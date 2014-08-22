@@ -1,5 +1,7 @@
 # Makefile
 
+You can build this project automatically ready for *nix based system using a simple makefile given below, which will run all commands in order for you.
+
 name: `makefile`
 ```
 .PHONY: all update-repo dependency-install unit-tests file-permission
@@ -21,12 +23,17 @@ unit-tests:
 	vendor/bin/phpunit
 
 file-permission:
+        mkdir -p application/logs
+        mkdir -p application/cache
+        mkdir -p application/models/proxies
 	chmod 777 application/logs
 	chmod 777 application/cache
 	chmod 777 application/models/proxies
 ```
 
-# Deployment Script:
+# Remote Deployment Script:
+
+If you have your project hosted on a remote repository(github/bitbucket), then you can easily implement automated deployment process on push hook event. Put the following file on your project root with web server user has execution access to it and point to it from hook settings. See the magic!
 
 name: `deploy.php`
 ```
