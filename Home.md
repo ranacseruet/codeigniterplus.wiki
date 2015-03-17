@@ -7,3 +7,6 @@ Please go ahead through various pages to know about it!
 3. [Automated Build/Deployment On Server](https://github.com/ranacseruet/codeigniterplus/wiki/Deployment)
 4. [All release notes](https://github.com/ranacseruet/codeigniterplus/wiki/Release-Note)
 
+
+### [Basic Steps To Get Started](https://github.com/ranacseruet/codeigniterplus/wiki/Tutorial)
+
